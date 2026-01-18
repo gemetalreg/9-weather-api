@@ -1,0 +1,33 @@
+{
+  "name": "weather-ap-demo",
+  "version": "1.0.0",
+  "description": "API for getting weather",
+  "main": "weather.js",
+  "bin": {
+    "weather": "weather.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node weather.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+	"API",
+    "weather"
+  ],
+  "author": "Anton Larichev",
+  "license": "ISC",
+  "homepage": "https://purpleschool.ru",
+  "repository": {
+    "type": "git",
+    "url": "https://purpleschool.ru"
+  },
+  "bugs": {
+    "url": "https://purpleschool.ru",
+    "email": "antonlarichev@gmail.com"
+  },
+  "dependencies": {
+    "axios": "^0.21.4",
+    "express": "^5.2.1"
+  }
+}
